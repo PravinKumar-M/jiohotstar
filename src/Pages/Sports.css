@@ -1,0 +1,29 @@
+.sport{
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+gap:20px;
+z-index: 1000px;
+   animation: slide 10s linear infinite;
+}
+.sport2{
+    transition: 0.4s;
+    background-color: black;
+  cursor: pointer;
+}
+@keyframes slide{
+    0%{
+         transform: translateX(0%);
+    }
+    100%{
+ transform: translatex(-10%);
+    }
+}
+ .sport2:hover{
+    transform: scale(1.2,1.2);
+ }
+ .p5{
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   gap: 20px;  
+ }
+ 
